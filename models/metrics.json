@@ -1,0 +1,66 @@
+{
+  "model_name": "Random Forest (Tuned)",
+  "algorithm": "RandomForestRegressor",
+  "trained_at": "2026-10-26T20:08:11.872095+00:00",
+  "random_state": 42,
+  "dataset": "California Housing (fetch_california_housing)",
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "metrics": {
+    "r2": 0.8089,
+    "mae": 0.3284,
+    "rmse": 0.5024
+  },
+  "all_models": {
+    "Linear Regression": {
+      "r2": 0.645,
+      "mae": 0.5052,
+      "rmse": 0.6848
+    },
+    "Random Forest (Tuned)": {
+      "r2": 0.8089,
+      "mae": 0.3284,
+      "rmse": 0.5024
+    },
+    "Gradient Boosting": {
+      "r2": 0.8038,
+      "mae": 0.3453,
+      "rmse": 0.5091
+    }
+  },
+  "cross_validation": {
+    "Linear Regression": {
+      "cv_r2_mean": 0.6376,
+      "cv_r2_std": 0.0099,
+      "cv_rmse_mean": 0.6951,
+      "cv_mae_mean": 0.5008
+    },
+    "Random Forest (Baseline)": {
+      "cv_r2_mean": 0.8061,
+      "cv_r2_std": 0.0048,
+      "cv_rmse_mean": 0.5084,
+      "cv_mae_mean": 0.3326
+    },
+    "Gradient Boosting": {
+      "cv_r2_mean": 0.8113,
+      "cv_r2_std": 0.0093,
+      "cv_rmse_mean": 0.5015,
+      "cv_mae_mean": 0.345
+    }
+  },
+  "best_hyperparameters": {
+    "regressor__max_depth": 25,
+    "regressor__min_samples_split": 2,
+    "regressor__n_estimators": 150
+  },
+  "train_samples": 16499,
+  "test_samples": 4125
+}
